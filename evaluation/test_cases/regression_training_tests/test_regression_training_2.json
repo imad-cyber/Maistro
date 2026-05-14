@@ -1,0 +1,11 @@
+{
+  "id": "regression_train_2",
+  "domain": "regression_training",
+  "prompt": "predict target age from /datasets/biomarkers.csv, output to /models/age_predictor/",
+  "expected_output": {
+    "tool": "regression_training",
+    "input_path": "/datasets/biomarkers.csv",
+    "output_dir": "/models/age_predictor/",
+    "target_column": "age"
+  }
+}

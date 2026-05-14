@@ -1,0 +1,10 @@
+{
+  "id": "regression_inf_2",
+  "domain": "regression_inference",
+  "prompt": "Run inference on /data/blood_tests.csv using /models/age_predictor.pkl",
+  "expected_output": {
+    "tool": "regression_inference",
+    "input_path": "/data/blood_tests.csv",
+    "model_path": "/models/age_predictor.pkl"
+  }
+}

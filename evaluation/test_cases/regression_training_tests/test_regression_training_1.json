@@ -1,0 +1,12 @@
+{
+  "id": "regression_train_1",
+  "domain": "regression_training",
+  "prompt": "Train a regression model on /data/datasets/lung_capacity.csv using target column capacity_ml, save the best model to /results/lung_models/ fold=5",
+  "expected_output": {
+    "tool": "regression_training",
+    "input_path": "/data/datasets/lung_capacity.csv",
+    "output_dir": "/results/lung_models/",
+    "target_column": "capacity_ml",
+    "fold": 5
+  }
+}

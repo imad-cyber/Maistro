@@ -1,0 +1,12 @@
+{
+  "id": "radiomics_2",
+  "domain": "radiomics",
+  "prompt": "Process MRI images at /data/mri_scans with masks stored at /data/segmentations, use 8 workers, save extracted radiomics features to /results/radiomics_features",
+  "expected_output": {
+    "tool": "radiomics",
+    "image_dir": "/data/mri_scans",
+    "mask_dir": "/data/segmentations",
+    "output_dir": "/results/radiomics_features",
+    "n_workers": 8
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "baseline": {
+    "success_rate": 0.0,
+    "passed": 0,
+    "total": 8,
+    "by_domain": {
+      "classification": {
+        "passed": 0,
+        "total": 2
+      },
+      "eda": {
+        "passed": 0,
+        "total": 2
+      },
+      "nnunet": {
+        "passed": 0,
+        "total": 2
+      },
+      "radiomics": {
+        "passed": 0,
+        "total": 2
+      }
+    }
+  },
+  "optimized": {
+    "success_rate": 100.0,
+    "passed": 8,
+    "total": 8,
+    "by_domain": {
+      "classification": {
+        "passed": 2,
+        "total": 2
+      },
+      "eda": {
+        "passed": 2,
+        "total": 2
+      },
+      "nnunet": {
+        "passed": 2,
+        "total": 2
+      },
+      "radiomics": {
+        "passed": 2,
+        "total": 2
+      }
+    }
+  },
+  "improvement": {
+    "percentage_points": 100.0,
+    "additional_passed": 8
+  }
+}

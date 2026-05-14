@@ -1,0 +1,10 @@
+{
+  "id": "eda_1",
+  "domain": "eda",
+  "prompt": "Perform exploratory data analysis on the dataset at /data/tabulated_datasets/classification/heart_disease_classification.csv, generate summary statistics and visualizations to /results/eda_report",
+  "expected_output": {
+    "tool": "eda",
+    "data_path": "/data/tabulated_datasets/classification/heart_disease_classification.csv",
+    "output_dir": "/results/eda_report"
+  }
+}

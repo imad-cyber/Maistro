@@ -1,0 +1,11 @@
+{
+  "id": "classification_1",
+  "domain": "classification",
+  "prompt": "Classify medical images from /data/image_datasets/pathmnist_64/test using pre-trained ResNet50 model, save predictions to /results/pathmnist_predictions.csv",
+  "expected_output": {
+    "tool": "classification",
+    "image_dir": "/data/image_datasets/pathmnist_64/test",
+    "output_dir": "/results/pathmnist_predictions.csv",
+    "model": "ResNet50"
+  }
+}

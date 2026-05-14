@@ -1,0 +1,462 @@
+{
+  "week": 2,
+  "optimization": "LLM Integration + Context Pruning + Tool Execution",
+  "timestamp": 1775314149.670111,
+  "total_tests": 8,
+  "test_results": [
+    {
+      "id": "classification_1",
+      "domain": "classification",
+      "extraction_success": true,
+      "execution_success": true,
+      "overall_success": true,
+      "latency_ms": 2772.65,
+      "prompt": "Classify medical images from /data/image_datasets/pathmnist_64/test using pre-trained ResNet50 model, save predictions to /results/pathmnist_predictions.csv",
+      "pruned_prompt": "Classify medical images from /data/image_datasets/pathmnist_64/test using pre-trained ResNet50 model, save predictions to /results/pathmnist_predictions.csv",
+      "tokens_pruned_percent": 0.0,
+      "extracted_parameters": {
+        "image_dir": "/data/image_datasets/pathmnist_64/test",
+        "output_dir": "/results/pathmnist_predictions.csv",
+        "model": "ResNet50",
+        "tool": "classification"
+      },
+      "expected_parameters": {
+        "tool": "classification",
+        "image_dir": "/data/image_datasets/pathmnist_64/test",
+        "output_dir": "/results/pathmnist_predictions.csv",
+        "model": "ResNet50"
+      },
+      "tool_output": {
+        "success": true,
+        "parameters_used": {
+          "image_dir": "/data/image_datasets/pathmnist_64/test",
+          "output_dir": "/results/pathmnist_predictions.csv",
+          "model": "ResNet50",
+          "tool": "classification"
+        },
+        "images_classified": 399,
+        "model_used": "ResNet50",
+        "batch_size": 32,
+        "accuracy": 0.9229,
+        "precision": 0.8282,
+        "recall": 0.8703,
+        "f1_score": 0.8944,
+        "inference_time_per_image_ms": 61.57,
+        "output_format": "JSON predictions + confidence scores",
+        "cache_path": "/results/pathmnist_predictions.csv/classification_results.json",
+        "tool": "classification",
+        "execution_id": 1,
+        "timestamp": "2026-04-04T19:49:12.442754"
+      },
+      "llm_reasoning_preview": "```json\n{\n  \"reasoning\": \"The user's request specifies the required parameters: image_dir as /data/image_datasets/pathmnist_64/test and output_dir as /results/pathmnist_predictions.csv. The optional p...",
+      "errors": []
+    },
+    {
+      "id": "classification_2",
+      "domain": "classification",
+      "extraction_success": true,
+      "execution_success": true,
+      "overall_success": true,
+      "latency_ms": 2876.31,
+      "prompt": "Run inference on pneumonia X-rays at /data/image_datasets/pneumoniamnist_128/test with batch size 32, use VGG16 architecture, output results to /output/pneumonia_results.json with 2 workers",
+      "pruned_prompt": "Run inference on pneumonia X-rays at /data/image_datasets/pneumoniamnist_128/test with batch size 32, use VGG16 architecture, output results to /output/pneumonia_results.json with 2 workers",
+      "tokens_pruned_percent": 0.0,
+      "extracted_parameters": {
+        "image_dir": "/data/image_datasets/pneumoniamnist_128/test",
+        "output_dir": "/output/pneumonia_results.json",
+        "model": "VGG16",
+        "batch_size": 32,
+        "n_workers": 2,
+        "tool": "classification"
+      },
+      "expected_parameters": {
+        "tool": "classification",
+        "image_dir": "/data/image_datasets/pneumoniamnist_128/test",
+        "output_dir": "/output/pneumonia_results.json",
+        "model": "VGG16",
+        "batch_size": 32,
+        "n_workers": 2
+      },
+      "tool_output": {
+        "success": true,
+        "parameters_used": {
+          "image_dir": "/data/image_datasets/pneumoniamnist_128/test",
+          "output_dir": "/output/pneumonia_results.json",
+          "model": "VGG16",
+          "batch_size": 32,
+          "n_workers": 2,
+          "tool": "classification"
+        },
+        "images_classified": 436,
+        "model_used": "ResNet50",
+        "batch_size": 32,
+        "accuracy": 0.9179,
+        "precision": 0.9281,
+        "recall": 0.8838,
+        "f1_score": 0.9199,
+        "inference_time_per_image_ms": 90.8,
+        "output_format": "JSON predictions + confidence scores",
+        "cache_path": "/output/pneumonia_results.json/classification_results.json",
+        "tool": "classification",
+        "execution_id": 2,
+        "timestamp": "2026-04-04T19:49:15.319552"
+      },
+      "llm_reasoning_preview": "```json\n{\n  \"reasoning\": \"The user specified the input directory for images as /data/image_datasets/pneumoniamnist_128/test, the output directory as /output/pneumonia_results.json, the model architect...",
+      "errors": []
+    },
+    {
+      "id": "eda_1",
+      "domain": "eda",
+      "extraction_success": true,
+      "execution_success": true,
+      "overall_success": true,
+      "latency_ms": 2675.2,
+      "prompt": "Perform exploratory data analysis on the dataset at /data/tabulated_datasets/classification/heart_disease_classification.csv, generate summary statistics and visualizations to /results/eda_report",
+      "pruned_prompt": "Perform exploratory data analysis on the dataset at /data/tabulated_datasets/classification/heart_disease_classification.csv, generate summary statistics and visualizations to /results/eda_report",
+      "tokens_pruned_percent": 0.0,
+      "extracted_parameters": {
+        "data_path": "/data/tabulated_datasets/classification/heart_disease_classification.csv",
+        "output_dir": "/results/eda_report",
+        "tool": "eda"
+      },
+      "expected_parameters": {
+        "tool": "eda",
+        "data_path": "/data/tabulated_datasets/classification/heart_disease_classification.csv",
+        "output_dir": "/results/eda_report"
+      },
+      "tool_output": {
+        "success": true,
+        "parameters_used": {
+          "output_dir": "/results/eda_report",
+          "tool": "eda",
+          "csv_file": "/data/tabulated_datasets/classification/heart_disease_classification.csv"
+        },
+        "rows_analyzed": 2928,
+        "columns_analyzed": 32,
+        "missing_values_detected": 2,
+        "statistical_summary": {
+          "mean": 101.76,
+          "std": 43.5,
+          "min": 12.58,
+          "max": 244.85,
+          "q1": 50.73,
+          "q3": 170.03,
+          "correlation_strongest": 0.59,
+          "outlier_percentage": 1.29
+        },
+        "test_set_size": "20%",
+        "visualizations_generated": 8,
+        "output_format": "HTML report + CSV statistics",
+        "cache_path": "/results/eda_report/eda_report.html",
+        "tool": "eda",
+        "execution_id": 1,
+        "timestamp": "2026-04-04T19:49:17.995247"
+      },
+      "llm_reasoning_preview": "```json\n{\n  \"reasoning\": \"The user specified the data path as /data/tabulated_datasets/classification/heart_disease_classification.csv and the output directory as /results/eda_report. No optional para...",
+      "errors": []
+    },
+    {
+      "id": "eda_2",
+      "domain": "eda",
+      "extraction_success": true,
+      "execution_success": true,
+      "overall_success": true,
+      "latency_ms": 7303.86,
+      "prompt": "Analyze diabetes prediction dataset at /data/predict_diabetes.csv with test size 0.2, store EDA results in /output/diabetes_analysis, use 4 workers",
+      "pruned_prompt": "Analyze diabetes prediction dataset at /data/predict_diabetes.csv with test size 0.2, store EDA results in /output/diabetes_analysis, use 4 workers",
+      "tokens_pruned_percent": 0.0,
+      "extracted_parameters": {
+        "data_path": "/data/predict_diabetes.csv",
+        "output_dir": "/output/diabetes_analysis",
+        "test_size": 0.2,
+        "n_workers": 4,
+        "tool": "eda"
+      },
+      "expected_parameters": {
+        "tool": "eda",
+        "data_path": "/data/predict_diabetes.csv",
+        "output_dir": "/output/diabetes_analysis",
+        "test_size": 0.2,
+        "n_workers": 4
+      },
+      "tool_output": {
+        "success": true,
+        "parameters_used": {
+          "output_dir": "/output/diabetes_analysis",
+          "test_size": 0.2,
+          "n_workers": 4,
+          "tool": "eda",
+          "csv_file": "/data/predict_diabetes.csv"
+        },
+        "rows_analyzed": 2757,
+        "columns_analyzed": 20,
+        "missing_values_detected": 15,
+        "statistical_summary": {
+          "mean": 125.46,
+          "std": 14.87,
+          "min": 27.08,
+          "max": 239.77,
+          "q1": 40.25,
+          "q3": 189.96,
+          "correlation_strongest": 0.839,
+          "outlier_percentage": 2.16
+        },
+        "test_set_size": "20%",
+        "visualizations_generated": 7,
+        "output_format": "HTML report + CSV statistics",
+        "cache_path": "/output/diabetes_analysis/eda_report.html",
+        "tool": "eda",
+        "execution_id": 2,
+        "timestamp": "2026-04-04T19:49:25.299513"
+      },
+      "llm_reasoning_preview": "```json\n{\n  \"reasoning\": \"The user specified the data path as /data/predict_diabetes.csv, the test size as 0.2, the output directory as /output/diabetes_analysis, and the number of workers as 4. All r...",
+      "errors": []
+    },
+    {
+      "id": "nnunet_1",
+      "domain": "nnunet",
+      "extraction_success": true,
+      "execution_success": true,
+      "overall_success": true,
+      "latency_ms": 2056.7,
+      "prompt": "Run nnUNet inference on BraTS dataset at /data/brats_images with trained model from /models/brats_model, save segmentations to /results/brats_segmentations",
+      "pruned_prompt": "Run nnUNet inference on BraTS dataset at /data/brats_images with trained model from /models/brats_model, save segmentations to /results/brats_segmentations",
+      "tokens_pruned_percent": 0.0,
+      "extracted_parameters": {
+        "image_dir": "/data/brats_images",
+        "model_path": "/models/brats_model",
+        "output_dir": "/results/brats_segmentations",
+        "tool": "nnunet"
+      },
+      "expected_parameters": {
+        "tool": "nnunet",
+        "image_dir": "/data/brats_images",
+        "model_path": "/models/brats_model",
+        "output_dir": "/results/brats_segmentations"
+      },
+      "tool_output": {
+        "success": true,
+        "parameters_used": {
+          "model_path": "/models/brats_model",
+          "output_dir": "/results/brats_segmentations",
+          "tool": "nnunet",
+          "input_dir": "/data/brats_images"
+        },
+        "volumes_segmented": 44,
+        "task_id": 999,
+        "dice_coefficient": 0.7926,
+        "hausdorff_distance": 1.69,
+        "segmentation_time_per_volume_seconds": 179.03,
+        "memory_used_gb": 8.3,
+        "output_format": "NIfTI segmentation masks",
+        "class_names": [
+          "background",
+          "target_organ"
+        ],
+        "cache_path": "/results/brats_segmentations/segmentations/",
+        "tool": "nnunet",
+        "execution_id": 1,
+        "timestamp": "2026-04-04T19:49:27.357016"
+      },
+      "llm_reasoning_preview": "```json\n{\n  \"reasoning\": \"The user specified the input image directory as /data/brats_images, the model path as /models/brats_model, and the output directory for segmentations as /results/brats_segmen...",
+      "errors": []
+    },
+    {
+      "id": "nnunet_2",
+      "domain": "nnunet",
+      "extraction_success": true,
+      "execution_success": true,
+      "overall_success": true,
+      "latency_ms": 2569.54,
+      "prompt": "Process liver CT scans from /data/liver_ct with pre-computed nnUNet model at /models/liver_model, run with 4 GPUs, store predictions at /predictions/liver_segmentations, use batch size 16",
+      "pruned_prompt": "Process liver CT scans from /data/liver_ct with pre-computed nnUNet model at /models/liver_model, run with 4 GPUs, store predictions at /predictions/liver_segmentations, use batch size 16",
+      "tokens_pruned_percent": 0.0,
+      "extracted_parameters": {
+        "image_dir": "/data/liver_ct",
+        "model_path": "/models/liver_model",
+        "output_dir": "/predictions/liver_segmentations",
+        "n_gpus": 4,
+        "batch_size": 16,
+        "tool": "nnunet"
+      },
+      "expected_parameters": {
+        "tool": "nnunet",
+        "image_dir": "/data/liver_ct",
+        "model_path": "/models/liver_model",
+        "output_dir": "/predictions/liver_segmentations",
+        "n_gpus": 4,
+        "batch_size": 16
+      },
+      "tool_output": {
+        "success": true,
+        "parameters_used": {
+          "model_path": "/models/liver_model",
+          "output_dir": "/predictions/liver_segmentations",
+          "n_gpus": 4,
+          "batch_size": 16,
+          "tool": "nnunet",
+          "input_dir": "/data/liver_ct"
+        },
+        "volumes_segmented": 53,
+        "task_id": 999,
+        "dice_coefficient": 0.741,
+        "hausdorff_distance": 3.32,
+        "segmentation_time_per_volume_seconds": 31.71,
+        "memory_used_gb": 9.7,
+        "output_format": "NIfTI segmentation masks",
+        "class_names": [
+          "background",
+          "target_organ"
+        ],
+        "cache_path": "/predictions/liver_segmentations/segmentations/",
+        "tool": "nnunet",
+        "execution_id": 2,
+        "timestamp": "2026-04-04T19:49:29.927026"
+      },
+      "llm_reasoning_preview": "```json\n{\n  \"reasoning\": \"The user specified the input image directory as /data/liver_ct, the model path as /models/liver_model, the output directory as /predictions/liver_segmentations, the number of...",
+      "errors": []
+    },
+    {
+      "id": "radiomics_1",
+      "domain": "radiomics",
+      "extraction_success": true,
+      "execution_success": true,
+      "overall_success": true,
+      "latency_ms": 4622.65,
+      "prompt": "Extract shape and texture features from CT scans in /data/ct_images with corresponding segmentation masks at /data/ct_masks, output results to /data/radiomics_output",
+      "pruned_prompt": "Extract shape and texture features from CT scans in /data/ct_images with corresponding segmentation masks at /data/ct_masks, output results to /data/radiomics_output",
+      "tokens_pruned_percent": 0.0,
+      "extracted_parameters": {
+        "image_dir": "/data/ct_images",
+        "mask_dir": "/data/ct_masks",
+        "output_dir": "/data/radiomics_output",
+        "features": "shape, texture",
+        "tool": "radiomics"
+      },
+      "expected_parameters": {
+        "tool": "radiomics",
+        "image_dir": "/data/ct_images",
+        "mask_dir": "/data/ct_masks",
+        "output_dir": "/data/radiomics_output"
+      },
+      "tool_output": {
+        "success": true,
+        "parameters_used": {
+          "image_dir": "/data/ct_images",
+          "mask_dir": "/data/ct_masks",
+          "output_dir": "/data/radiomics_output",
+          "features": "shape, texture",
+          "tool": "radiomics"
+        },
+        "features_extracted": 8,
+        "sample_features": {
+          "shape_Volume": 85.6045,
+          "shape_SurfaceArea": 93.6399,
+          "glcm_Correlation": 63.1783,
+          "glcm_Contrast": 88.3734,
+          "glrlm_ShortRunEmphasis": 62.0503
+        },
+        "n_images_processed": 16,
+        "extraction_time_seconds": 6.04,
+        "output_format": "CSV with radiomics features",
+        "cache_path": "/data/radiomics_output/radiomics_features.csv",
+        "tool": "radiomics",
+        "execution_id": 1,
+        "timestamp": "2026-04-04T19:49:34.550133"
+      },
+      "llm_reasoning_preview": "```json\n{\n  \"reasoning\": \"The prompt specifies the directories for CT images and their corresponding masks, the output directory, and the feature types (shape and texture) to be extracted. These map d...",
+      "errors": []
+    },
+    {
+      "id": "radiomics_2",
+      "domain": "radiomics",
+      "extraction_success": true,
+      "execution_success": true,
+      "overall_success": true,
+      "latency_ms": 4827.83,
+      "prompt": "Process MRI images at /data/mri_scans with masks stored at /data/segmentations, use 8 workers, save extracted radiomics features to /results/radiomics_features",
+      "pruned_prompt": "Process MRI images at /data/mri_scans with masks stored at /data/segmentations, use 8 workers, save extracted radiomics features to /results/radiomics_features",
+      "tokens_pruned_percent": 0.0,
+      "extracted_parameters": {
+        "image_dir": "/data/mri_scans",
+        "mask_dir": "/data/segmentations",
+        "output_dir": "/results/radiomics_features",
+        "n_workers": 8,
+        "tool": "radiomics"
+      },
+      "expected_parameters": {
+        "tool": "radiomics",
+        "image_dir": "/data/mri_scans",
+        "mask_dir": "/data/segmentations",
+        "output_dir": "/results/radiomics_features",
+        "n_workers": 8
+      },
+      "tool_output": {
+        "success": true,
+        "parameters_used": {
+          "image_dir": "/data/mri_scans",
+          "mask_dir": "/data/segmentations",
+          "output_dir": "/results/radiomics_features",
+          "n_workers": 8,
+          "tool": "radiomics"
+        },
+        "features_extracted": 8,
+        "sample_features": {
+          "shape_Volume": 87.3642,
+          "shape_SurfaceArea": 71.9151,
+          "glcm_Correlation": 33.6176,
+          "glcm_Contrast": 74.5526,
+          "glrlm_ShortRunEmphasis": 47.6529
+        },
+        "n_images_processed": 24,
+        "extraction_time_seconds": 6.04,
+        "output_format": "CSV with radiomics features",
+        "cache_path": "/results/radiomics_features/radiomics_features.csv",
+        "tool": "radiomics",
+        "execution_id": 2,
+        "timestamp": "2026-04-04T19:49:39.382792"
+      },
+      "llm_reasoning_preview": "```json\n{\n  \"reasoning\": \"The prompt specifies the input image directory as /data/mri_scans, the mask directory as /data/segmentations, and the output directory for features as /results/radiomics_feat...",
+      "errors": []
+    }
+  ],
+  "summary": {
+    "extraction_passed": 8,
+    "extraction_failed": 0,
+    "extraction_rate": 100.0,
+    "execution_passed": 8,
+    "execution_failed": 0,
+    "execution_rate": 100.0,
+    "overall_passed": 8,
+    "by_domain": {
+      "classification": {
+        "total": 2,
+        "extraction_passed": 2,
+        "execution_passed": 2,
+        "avg_latency_ms": 2772.65,
+        "avg_tokens_pruned": 0.0
+      },
+      "eda": {
+        "total": 2,
+        "extraction_passed": 2,
+        "execution_passed": 2,
+        "avg_latency_ms": 2675.2,
+        "avg_tokens_pruned": 0.0
+      },
+      "nnunet": {
+        "total": 2,
+        "extraction_passed": 2,
+        "execution_passed": 2,
+        "avg_latency_ms": 2056.7,
+        "avg_tokens_pruned": 0.0
+      },
+      "radiomics": {
+        "total": 2,
+        "extraction_passed": 2,
+        "execution_passed": 2,
+        "avg_latency_ms": 4622.65,
+        "avg_tokens_pruned": 0.0
+      }
+    }
+  }
+}

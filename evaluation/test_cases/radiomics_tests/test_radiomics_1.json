@@ -1,0 +1,11 @@
+{
+  "id": "radiomics_1",
+  "domain": "radiomics",
+  "prompt": "Extract shape and texture features from CT scans in /data/ct_images with corresponding segmentation masks at /data/ct_masks, output results to /data/radiomics_output",
+  "expected_output": {
+    "tool": "radiomics",
+    "image_dir": "/data/ct_images",
+    "mask_dir": "/data/ct_masks",
+    "output_dir": "/data/radiomics_output"
+  }
+}

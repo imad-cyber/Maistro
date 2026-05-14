@@ -1,0 +1,13 @@
+{
+  "id": "nnunet_2",
+  "domain": "nnunet",
+  "prompt": "Process liver CT scans from /data/liver_ct with pre-computed nnUNet model at /models/liver_model, run with 4 GPUs, store predictions at /predictions/liver_segmentations, use batch size 16",
+  "expected_output": {
+    "tool": "nnunet",
+    "image_dir": "/data/liver_ct",
+    "model_path": "/models/liver_model",
+    "output_dir": "/predictions/liver_segmentations",
+    "n_gpus": 4,
+    "batch_size": 16
+  }
+}

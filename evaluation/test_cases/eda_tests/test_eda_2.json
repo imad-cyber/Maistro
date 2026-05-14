@@ -1,0 +1,12 @@
+{
+  "id": "eda_2",
+  "domain": "eda",
+  "prompt": "Analyze diabetes prediction dataset at /data/predict_diabetes.csv with test size 0.2, store EDA results in /output/diabetes_analysis, use 4 workers",
+  "expected_output": {
+    "tool": "eda",
+    "data_path": "/data/predict_diabetes.csv",
+    "output_dir": "/output/diabetes_analysis",
+    "test_size": 0.2,
+    "n_workers": 4
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "total_tests": 6,
+  "test_results": [
+    {
+      "id": "classification_1",
+      "domain": "classification",
+      "extraction_success": true,
+      "execution_success": true,
+      "latency_ms": 2730.3,
+      "extracted_parameters": {
+        "image_dir": "/data/image_datasets/pathmnist_64/test",
+        "output_dir": "/results/pathmnist_predictions.csv",
+        "model": "ResNet50",
+        "tool": "classification"
+      },
+      "expected_parameters": {
+        "tool": "classification",
+        "image_dir": "/data/image_datasets/pathmnist_64/test",
+        "output_dir": "/results/pathmnist_predictions.csv",
+        "model": "ResNet50"
+      },
+      "llm_reasoning_preview": "```json\n{\n  \"reasoning\": \"The user's request specifies the input image directory as /data/image_datasets/pathmnist_64/test and the output directory for predictions as /results/pathmnist_predictions.cs...",
+      "errors": []
+    },
+    {
+      "id": "eda_1",
+      "domain": "eda",
+      "extraction_success": true,
+      "execution_success": true,
+      "latency_ms": 1338.25,
+      "extracted_parameters": {
+        "data_path": "/data/tabulated_datasets/classification/heart_disease_classification.csv",
+        "output_dir": "/results/eda_report",
+        "tool": "eda"
+      },
+      "expected_parameters": {
+        "tool": "eda",
+        "data_path": "/data/tabulated_datasets/classification/heart_disease_classification.csv",
+        "output_dir": "/results/eda_report"
+      },
+      "llm_reasoning_preview": "```json\n{\n  \"reasoning\": \"The user specified the data path as /data/tabulated_datasets/classification/heart_disease_classification.csv and the output directory as /results/eda_report. No optional para...",
+      "errors": []
+    },
+    {
+      "id": "nnunet_1",
+      "domain": "nnunet",
+      "extraction_success": true,
+      "execution_success": true,
+      "latency_ms": 1835.32,
+      "extracted_parameters": {
+        "image_dir": "/data/brats_images",
+        "model_path": "/models/brats_model",
+        "output_dir": "/results/brats_segmentations",
+        "tool": "nnunet"
+      },
+      "expected_parameters": {
+        "tool": "nnunet",
+        "image_dir": "/data/brats_images",
+        "model_path": "/models/brats_model",
+        "output_dir": "/results/brats_segmentations"
+      },
+      "llm_reasoning_preview": "```json\n{\n  \"reasoning\": \"The user specified the input image directory as /data/brats_images, the model path as /models/brats_model, and the output directory as /results/brats_segmentations. No option...",
+      "errors": []
+    },
+    {
+      "id": "radiomics_1",
+      "domain": "radiomics",
+      "extraction_success": true,
+      "execution_success": true,
+      "latency_ms": 1666.91,
+      "extracted_parameters": {
+        "image_dir": "/data/ct_images",
+        "mask_dir": "/data/ct_masks",
+        "output_dir": "/data/radiomics_output",
+        "features": "shape, texture",
+        "tool": "radiomics"
+      },
+      "expected_parameters": {
+        "tool": "radiomics",
+        "image_dir": "/data/ct_images",
+        "mask_dir": "/data/ct_masks",
+        "output_dir": "/data/radiomics_output"
+      },
+      "llm_reasoning_preview": "```json\n{\n  \"reasoning\": \"The user specified the input image directory as /data/ct_images, the mask directory as /data/ct_masks, and the output directory as /data/radiomics_output. The user also reque...",
+      "errors": []
+    },
+    {
+      "id": "regression_inf_1",
+      "domain": "regression_inference",
+      "extraction_success": true,
+      "execution_success": true,
+      "latency_ms": 2265.93,
+      "extracted_parameters": {
+        "input_path": "/data/new_patients.csv",
+        "model_path": "/models/lung_model.pkl",
+        "output_dir": "/output/predictions/",
+        "tool": "regression_inference"
+      },
+      "expected_parameters": {
+        "tool": "regression_inference",
+        "input_path": "/data/new_patients.csv",
+        "model_path": "/models/lung_model.pkl",
+        "output_dir": "/output/predictions/"
+      },
+      "llm_reasoning_preview": "```json\n{\n  \"reasoning\": \"The user specified the model path as /models/lung_model.pkl and the input data path as /data/new_patients.csv. The output directory was given as /output/predictions/. No grou...",
+      "errors": []
+    },
+    {
+      "id": "regression_train_1",
+      "domain": "regression_training",
+      "extraction_success": true,
+      "execution_success": true,
+      "latency_ms": 2248.65,
+      "extracted_parameters": {
+        "input_path": "/data/datasets/lung_capacity.csv",
+        "output_dir": "/results/lung_models/",
+        "target_column": "capacity_ml",
+        "fold": 5,
+        "tool": "regression_training"
+      },
+      "expected_parameters": {
+        "tool": "regression_training",
+        "input_path": "/data/datasets/lung_capacity.csv",
+        "output_dir": "/results/lung_models/",
+        "target_column": "capacity_ml",
+        "fold": 5
+      },
+      "llm_reasoning_preview": "```json\n{\n  \"reasoning\": \"The user specified the input path as /data/datasets/lung_capacity.csv, the target column as capacity_ml, and the output directory as /results/lung_models/. The user also ment...",
+      "errors": []
+    }
+  ]
+}

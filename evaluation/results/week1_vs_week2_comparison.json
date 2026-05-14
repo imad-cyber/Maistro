@@ -1,0 +1,119 @@
+{
+  "timestamp": 1775297728.001322,
+  "week1_summary": {
+    "total_passed": 8,
+    "total_failed": 0,
+    "success_rate": 1.0,
+    "by_domain": {
+      "classification": {
+        "passed": 2,
+        "total": 2
+      },
+      "eda": {
+        "passed": 2,
+        "total": 2
+      },
+      "nnunet": {
+        "passed": 2,
+        "total": 2
+      },
+      "radiomics": {
+        "passed": 2,
+        "total": 2
+      }
+    }
+  },
+  "week2_summary": {
+    "extraction_passed": 8,
+    "extraction_failed": 0,
+    "extraction_rate": 100.0,
+    "execution_passed": 8,
+    "execution_failed": 0,
+    "execution_rate": 100.0,
+    "overall_passed": 8,
+    "by_domain": {
+      "classification": {
+        "total": 2,
+        "extraction_passed": 2,
+        "execution_passed": 2,
+        "avg_latency_ms": 2.87,
+        "avg_tokens_pruned": 0.0
+      },
+      "eda": {
+        "total": 2,
+        "extraction_passed": 2,
+        "execution_passed": 2,
+        "avg_latency_ms": 0.87,
+        "avg_tokens_pruned": 0.0
+      },
+      "nnunet": {
+        "total": 2,
+        "extraction_passed": 2,
+        "execution_passed": 2,
+        "avg_latency_ms": 0.5,
+        "avg_tokens_pruned": 0.0
+      },
+      "radiomics": {
+        "total": 2,
+        "extraction_passed": 2,
+        "execution_passed": 2,
+        "avg_latency_ms": 0.26,
+        "avg_tokens_pruned": 0.0
+      }
+    }
+  },
+  "improvements": {
+    "parameter_extraction": {
+      "week1": "100.0%",
+      "week2": "100.0%",
+      "status": "\u2713 Maintained"
+    },
+    "tool_execution": {
+      "week1": "N/A (extraction only)",
+      "week2": "100.0%",
+      "status": "\u2713 New capability"
+    }
+  },
+  "regressions": {},
+  "by_domain": {
+    "classification": {
+      "week1_extraction_rate": "100.0%",
+      "week2_extraction_rate": "100.0%",
+      "week2_execution_rate": "100.0%",
+      "extraction_maintained": true,
+      "avg_latency_ms": 2.87
+    },
+    "eda": {
+      "week1_extraction_rate": "100.0%",
+      "week2_extraction_rate": "100.0%",
+      "week2_execution_rate": "100.0%",
+      "extraction_maintained": true,
+      "avg_latency_ms": 0.87
+    },
+    "nnunet": {
+      "week1_extraction_rate": "100.0%",
+      "week2_extraction_rate": "100.0%",
+      "week2_execution_rate": "100.0%",
+      "extraction_maintained": true,
+      "avg_latency_ms": 0.5
+    },
+    "radiomics": {
+      "week1_extraction_rate": "100.0%",
+      "week2_extraction_rate": "100.0%",
+      "week2_execution_rate": "100.0%",
+      "extraction_maintained": true,
+      "avg_latency_ms": 0.26
+    }
+  },
+  "performance": {
+    "avg_latency_ms": 0.72,
+    "min_latency_ms": 0.25,
+    "max_latency_ms": 2.87,
+    "note": "Includes LLM inference time"
+  },
+  "context_pruning": {
+    "avg_reduction_percent": 0.0,
+    "tests_pruned": 8,
+    "note": "Token reduction via context pruning optimization"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "regression_inf_1",
+  "domain": "regression_inference",
+  "prompt": "Use the saved model /models/lung_model.pkl on /data/new_patients.csv to predict lung capacity. Save results to /output/predictions/",
+  "expected_output": {
+    "tool": "regression_inference",
+    "input_path": "/data/new_patients.csv",
+    "model_path": "/models/lung_model.pkl",
+    "output_dir": "/output/predictions/"
+  }
+}

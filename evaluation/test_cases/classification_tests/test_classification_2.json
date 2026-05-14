@@ -1,0 +1,13 @@
+{
+  "id": "classification_2",
+  "domain": "classification",
+  "prompt": "Run inference on pneumonia X-rays at /data/image_datasets/pneumoniamnist_128/test with batch size 32, use VGG16 architecture, output results to /output/pneumonia_results.json with 2 workers",
+  "expected_output": {
+    "tool": "classification",
+    "image_dir": "/data/image_datasets/pneumoniamnist_128/test",
+    "output_dir": "/output/pneumonia_results.json",
+    "model": "VGG16",
+    "batch_size": 32,
+    "n_workers": 2
+  }
+}

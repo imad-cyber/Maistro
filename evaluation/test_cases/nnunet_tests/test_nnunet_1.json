@@ -1,0 +1,11 @@
+{
+  "id": "nnunet_1",
+  "domain": "nnunet",
+  "prompt": "Run nnUNet inference on BraTS dataset at /data/brats_images with trained model from /models/brats_model, save segmentations to /results/brats_segmentations",
+  "expected_output": {
+    "tool": "nnunet",
+    "image_dir": "/data/brats_images",
+    "model_path": "/models/brats_model",
+    "output_dir": "/results/brats_segmentations"
+  }
+}

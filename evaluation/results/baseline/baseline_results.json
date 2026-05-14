@@ -1,0 +1,178 @@
+{
+  "week": 0,
+  "optimization": "None (Baseline)",
+  "timestamp": 1775059789.4911087,
+  "total_tests": 8,
+  "test_results": [
+    {
+      "id": "classification_1",
+      "domain": "classification",
+      "success": false,
+      "latency_ms": 0.002384185791015625,
+      "extracted": {
+        "tool": "classification",
+        "image_dir": "NOT_EXTRACTED"
+      },
+      "expected": {
+        "tool": "classification",
+        "image_dir": "/data/image_datasets/pathmnist_64/test",
+        "output_dir": "/results/pathmnist_predictions.csv",
+        "model": "ResNet50"
+      },
+      "prompt": "Classify medical images from /data/image_datasets/pathmnist_64/test using pre-trained ResNet50 model, save predictions to /results/pathmnist_predictions.csv"
+    },
+    {
+      "id": "classification_2",
+      "domain": "classification",
+      "success": false,
+      "latency_ms": 0.0016689300537109375,
+      "extracted": {
+        "tool": "classification",
+        "image_dir": "NOT_EXTRACTED",
+        "output_dir": "NOT_EXTRACTED"
+      },
+      "expected": {
+        "tool": "classification",
+        "image_dir": "/data/image_datasets/pneumoniamnist_128/test",
+        "output_dir": "/output/pneumonia_results.json",
+        "model": "VGG16",
+        "batch_size": 32,
+        "n_workers": 2
+      },
+      "prompt": "Run inference on pneumonia X-rays at /data/image_datasets/pneumoniamnist_128/test with batch size 32, use VGG16 architecture, output results to /output/pneumonia_results.json with 2 workers"
+    },
+    {
+      "id": "eda_1",
+      "domain": "eda",
+      "success": false,
+      "latency_ms": 0.0016689300537109375,
+      "extracted": {
+        "tool": "eda",
+        "data_path": "NOT_EXTRACTED"
+      },
+      "expected": {
+        "tool": "eda",
+        "data_path": "/data/tabulated_datasets/classification/heart_disease_classification.csv",
+        "output_dir": "/results/eda_report"
+      },
+      "prompt": "Perform exploratory data analysis on the dataset at /data/tabulated_datasets/classification/heart_disease_classification.csv, generate summary statistics and visualizations to /results/eda_report"
+    },
+    {
+      "id": "eda_2",
+      "domain": "eda",
+      "success": false,
+      "latency_ms": 0.0011920928955078125,
+      "extracted": {
+        "tool": "eda",
+        "data_path": "NOT_EXTRACTED",
+        "output_dir": "NOT_EXTRACTED"
+      },
+      "expected": {
+        "tool": "eda",
+        "data_path": "/data/predict_diabetes.csv",
+        "output_dir": "/output/diabetes_analysis",
+        "test_size": 0.2,
+        "n_workers": 4
+      },
+      "prompt": "Analyze diabetes prediction dataset at /data/predict_diabetes.csv with test size 0.2, store EDA results in /output/diabetes_analysis, use 4 workers"
+    },
+    {
+      "id": "nnunet_1",
+      "domain": "nnunet",
+      "success": false,
+      "latency_ms": 0.0016689300537109375,
+      "extracted": {
+        "tool": "nnunet",
+        "image_dir": "NOT_EXTRACTED",
+        "model_path": "NOT_EXTRACTED"
+      },
+      "expected": {
+        "tool": "nnunet",
+        "image_dir": "/data/brats_images",
+        "model_path": "/models/brats_model",
+        "output_dir": "/results/brats_segmentations"
+      },
+      "prompt": "Run nnUNet inference on BraTS dataset at /data/brats_images with trained model from /models/brats_model, save segmentations to /results/brats_segmentations"
+    },
+    {
+      "id": "nnunet_2",
+      "domain": "nnunet",
+      "success": false,
+      "latency_ms": 0.0016689300537109375,
+      "extracted": {
+        "tool": "nnunet",
+        "model_path": "NOT_EXTRACTED"
+      },
+      "expected": {
+        "tool": "nnunet",
+        "image_dir": "/data/liver_ct",
+        "model_path": "/models/liver_model",
+        "output_dir": "/predictions/liver_segmentations",
+        "n_gpus": 4,
+        "batch_size": 16
+      },
+      "prompt": "Process liver CT scans from /data/liver_ct with pre-computed nnUNet model at /models/liver_model, run with 4 GPUs, store predictions at /predictions/liver_segmentations, use batch size 16"
+    },
+    {
+      "id": "radiomics_1",
+      "domain": "radiomics",
+      "success": false,
+      "latency_ms": 0.0021457672119140625,
+      "extracted": {
+        "tool": "radiomics",
+        "image_dir": "NOT_EXTRACTED",
+        "mask_dir": "NOT_EXTRACTED",
+        "output_dir": "NOT_EXTRACTED"
+      },
+      "expected": {
+        "tool": "radiomics",
+        "image_dir": "/data/ct_images",
+        "mask_dir": "/data/ct_masks",
+        "output_dir": "/data/radiomics_output"
+      },
+      "prompt": "Extract shape and texture features from CT scans in /data/ct_images with corresponding segmentation masks at /data/ct_masks, output results to /data/radiomics_output"
+    },
+    {
+      "id": "radiomics_2",
+      "domain": "radiomics",
+      "success": false,
+      "latency_ms": 0.00095367431640625,
+      "extracted": {
+        "tool": "radiomics",
+        "image_dir": "NOT_EXTRACTED",
+        "mask_dir": "NOT_EXTRACTED"
+      },
+      "expected": {
+        "tool": "radiomics",
+        "image_dir": "/data/mri_scans",
+        "mask_dir": "/data/segmentations",
+        "output_dir": "/results/radiomics_features",
+        "n_workers": 8
+      },
+      "prompt": "Process MRI images at /data/mri_scans with masks stored at /data/segmentations, use 8 workers, save extracted radiomics features to /results/radiomics_features"
+    }
+  ],
+  "summary": {
+    "total_passed": 0,
+    "total_failed": 8,
+    "success_rate": 0.0,
+    "by_domain": {
+      "classification": {
+        "passed": 0,
+        "total": 2
+      },
+      "eda": {
+        "passed": 0,
+        "total": 2
+      },
+      "nnunet": {
+        "passed": 0,
+        "total": 2
+      },
+      "radiomics": {
+        "passed": 0,
+        "total": 2
+      }
+    }
+  }
+}
